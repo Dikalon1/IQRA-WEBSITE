@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-inter bg-brand-background text-brand-primary text-body;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-card shadow-sm p-6;
+  }
+
+  .page-title {
+    @apply text-page-title text-brand-primary mb-6;
+  }
+
+  .section-header {
+    @apply text-section-header text-brand-primary;
+  }
+
+  .caption {
+    @apply text-caption text-brand-secondary;
+  }
+}
